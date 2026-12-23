@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">OS Geladeira</string>
+    <string name="title_activity_main">OS Geladeira</string>
+    <string name="package_name">br.com.osgeladeira.app</string>
+    <string name="custom_url_scheme">br.com.osgeladeira.app</string>
+</resources>

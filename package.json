@@ -1,0 +1,34 @@
+{
+  "name": "os-geladeira",
+  "version": "1.6.3",
+  "description": "OS Geladeira: ordens de servico, estoque, caixa e rotas para tecnicos de refrigeracao (app Android gratuito do Robin Bug)",
+  "main": "index.js",
+  "scripts": {
+    "build:web": "esbuild src/main.js --bundle --minify --format=iife --target=chrome89 --outfile=www/app.js --external:html2canvas --external:dompurify --external:canvg --loader:.png=dataurl",
+    "sync": "npm run build:web && npx cap sync android",
+    "apk": "npm run sync && cd android && gradlew.bat assembleDebug"
+  },
+  "keywords": [],
+  "author": "Jairo Carvalho (Robin Bug)",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/geolocation": "^8.2.5",
+    "@capacitor/share": "^8.0.3",
+    "@supabase/supabase-js": "^2.119.2",
+    "jspdf": "^4.2.1",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2",
+    "esbuild": "^0.28.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eusourobinbug/geladeira.git"
+  }
+}
